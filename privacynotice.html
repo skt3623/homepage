@@ -65,8 +65,8 @@
         <p>Registered user information is necessary to provision and administer accounts.</p>
         <p>Profile information is provided by you and can be as much or as little as you desire. The same goes for follower/following information and content. If you include special category data in your profile information, such as details about your race, ethnic origin, political opinions, religious or philosophical beliefs, trade union membership, genetic or health information, or details about your sexual orientation or sex life, you are, legally-speaking, manifestly making this information public, which is a very lawyerly way of saying “it’s on you.”</p>
         <p>IP address and other machine identifiers are collected by default in Mastodon, presumably for the purposes of allowing mods to block/disable access to instances, to render the site properly on different devices, and because that is how the internet generally works.</p>
-        <p>Because the Fediverse (including other instances of Mastodon, and related platforms) is, in effect, a bunch of databases sharing data with one another, personal data is stored in databases (both a Postgres database we control on [your hosting provider], and other databases controlled by other instance admins).</p>
-        <p>Some information (such as user access, registration, errors, etc.) are also stored in separate Linux system logs (SystemD), which are also maintained on [your hosting provider]. These logs serve the purpose of maintenance and security of the server, and are rotated every [NN] days.</p>
+        <p>Because the Fediverse (including other instances of Mastodon, and related platforms) is, in effect, a bunch of databases sharing data with one another, personal data is stored in databases (both a local PostgreSQL database hosted on our self-managed hardware, and remote databases controlled by other instance admins)</p>
+        <p>Some information (such as user access, registration, errors, etc.) are also stored in separate Linux system logs (SystemD). These logs serve the purpose of maintenance and security of the server, and are rotated every 1 month days.</p>
     </section>
 
     <section>
@@ -74,20 +74,20 @@
         <p>we rely on consent obtained by the user's (third-party) ActivityPub service for processing follower information, posts, DMs, likes, &amp; boosts. we also rely on your consent if you create an account, update your profile, post, contact us via the admin email address, or follow users on this instance.</p>
         <p>In the unlikely event that you do something that violates the site rules, we rely on legitimate interests for subsequent processing (i.e., account suspension, deletion, or if necessary, reporting to authorities). If we are served with a legal order requiring us to provide information relating to you in connection with suspected or alleged misuse of the service, and we comply with that order, our lawful basis will be necessity to comply with a legal obligation.</p>
         <p><em>Please don't let it come to that.</em></p>
-        <p>we rely on contractual necessity and legitimate interests to host this instance and deal with emails. we have agreements in place with [your hosting provider] for hosting, and [your email provider] for email [LIST OTHER PROVIDERS HERE as well as the countries they are based in].</p>
+        <p>we rely on contractual necessity and legitimate interests to host this instance and deal with emails. Our primary application infrastructure is self-hosted and directly operated on private hardware, and [your email provider] for email.</p>
     </section>
 
     <section>
         <h2>Retaining Your Data</h2>
         <p>In the Preferences section of your account, you can set an automatic deletion period for your posts, likes, and boosts. This will delete posts from your home instance. However, if your posts have been copied, liked, or boosted by other users onto other instances, your deletion preferences may not always be honored. That's a technical limitation of the Fediverse and something admins can't control.</p>
         <p>Similarly, if you have a DM conversation with a user on another instance, and you delete your DM records, this does not delete the record of the conversation held by the other user.</p>
-        <p>The <code>sharkey.catgirlboobs.gay</code> server attempts to delete content stored in logs automatically after [NN] days, to make optimal use of server space.</p>
+        <p>The <code>sharkey.catgirlboobs.gay</code> server attempts to delete content stored in logs automatically after 1 month days, to make optimal use of server space.</p>
         <p>At the moment, we have no plans to disable accounts after a period of inactivity, so if you create an account here, it will remain on our server until:</p>
         <ul>
             <li>You choose to delete it;</li>
             <li>we delete the account manually;</li>
             <li>we delete the instance;</li>
-            <li>Something really bad happens ([your hosting provider] goes out of business, thermonuclear war, the heat death of the universe, etc.).</li>
+            <li>Something really bad happens (catastrophic hardware failure, thermonuclear war, the heat death of the universe, etc.).</li>
         </ul>
     </section>
 
@@ -97,7 +97,11 @@
         <p>To contact us, including to exercise your rights, please send an email to <a href="mailto:admin@catgirlboobs.gay">admin@catgirlboobs.gay</a>.</p>
         <p>You can also change your profile information directly at any time by going to <strong>Settings &rarr; Profile</strong> and making changes there.</p>
         <p>In terms of the right of portability, you can download your data as <code>.json</code> and <code>.csv</code> files by going to <strong>Settings &rarr; Import/Export &rarr; Data Export</strong> and downloading your data.</p>
-        <p>You also have the right to lodge a complaint with a Supervisory Authority. As a controller, the Lead Supervisory Authority for <code>sharkey.catgirlboobs.gay</code> is [YOUR REGULATOR]. You can find more information about lodging a complaint with [YOUR REGULATOR] by visiting <a href="[LINK TO YOUR REGULATOR'S PROCESS]">[YOUR REGULATOR'S PROCESS]</a>.</p>
+        <p>
+            You also have the right to lodge a complaint regarding data privacy or security with a relevant regulatory authority, such as the
+            <strong>Office of the New York State Attorney General (Bureau of Internet and Technology)</strong> or the
+            <strong>Federal Trade Commission (FTC)</strong>.
+        </p>
     </section>
 
     <section>
@@ -108,14 +112,13 @@
             <li>Reasonable security hardening of Postgres and the Mastodon instance itself</li>
             <li>Hourly, redundant backups of instance data</li>
             <li>Encryption in transit (TLS 1.3, via Let's Encrypt)</li>
-            <li>Encryption at rest on [your hosting provider] and [your email provider]</li>
+            <li>Encryption at rest on local storage volumes and [your email provider]</li>
             <li>End-to-end encryption via [your email provider] (if using a GPG-compliant mail client)</li>
             <li>Data processing agreements in place with our subprocessors</li>
         </ul>
 
         <p>we rely on assurances provided by [your service providers] regarding their own technical and organisational measures. Details on sub-processor controls can be found below:</p>
         <ul>
-            <li><a href="[your hosting provider DPA link]">[your hosting provider] DPA</a></li>
             <li><a href="[your email provider DPA link]">[your email provider] DPA</a></li>
         </ul>
     </section>
