@@ -1,4 +1,5 @@
 class Navbar extends HTMLElement {
+  // noinspection JSUnusedGlobalSymbols
   connectedCallback() {
     const currentPath = window.location.pathname;
 
