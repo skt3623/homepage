@@ -11,7 +11,7 @@ class Navbar extends HTMLElement {
             <li><a href="./projects.html">Projects</a></li>
             <li><a href="./contact.html">Contact</a></li>
 	          <li><a href="./credits.html">Credits</a></li>
-            <li><a href="https://status.catgirlboobs.gay" target="_blank" rel="noopener noreferrer">Status</a></li>
+            <li><a href="https://status.catgirlboobs.gay/status/sadie" target="_blank" rel="noopener noreferrer">Status</a></li>
           </ul>
         </div>
       </nav>
