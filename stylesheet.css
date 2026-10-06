@@ -313,3 +313,10 @@ blockquote p:last-child {
   opacity: 0.6;
   user-select: none;
 }
+
+.project-links-column {
+  margin-top: 0.85rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
