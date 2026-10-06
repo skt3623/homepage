@@ -2,16 +2,114 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-<script src="/components/navbar.js" defer></script>
-<script src="/components/oneko/oneko.js" defer></script>
-<link rel="stylesheet" href="/stylesheet.css">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link rel="icon" type="image/x-icon" href="/images/favicon.ico">
-<title>Projects</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects</title>
+
+    <link rel="stylesheet" href="/stylesheet.css">
+    <link rel="icon" type="image/x-icon" href="/images/favicon.ico">
+    <script src="/components/navbar.js" defer></script>
+    <script src="/components/oneko/oneko.js" defer></script>
 </head>
 <body>
+
 <site-navbar></site-navbar>
 
+<main class="page">
+    <h1>Projects</h1>
+    <p>A log of software, hardware, and server infrastructure projects I build and maintain.</p>
+
+    <div class="projects-container">
+        <article class="project-card">
+            <div class="project-header">
+                <h2>This Website</h2>
+                <div class="project-tags">
+                    <code>HTML/CSS</code>
+                    <code>Web Component</code>
+                    <code>Vaporwave</code>
+                </div>
+            </div>
+            <p>Cozy mech den! Built with vanilla HTML, CSS and no additional web frameworks.</p>
+            <div class="project-links">
+                <a href="https://git.catgirlboobs.gay/skt3623/homepage" target="_blank" rel="noopener">Repository</a>
+            </div>
+        </article>
+
+        <article class="project-card">
+            <div class="project-header">
+                <h2>Rainfall-Rust</h2>
+                <div class="project-tags">
+                    <code>Rust</code>
+                    <code>WIP</code>
+                </div>
+            </div>
+            <p>An ongoing rewrite of the original rainfall project in rust because I'm gay and therefore I must.</p>
+            <div class="project-links">
+                <a href="https://git.catgirlboobs.gay/skt3623/rainfall-rs" target="_blank" rel="noopener">Repository</a>
+                <!--  <a href="#" target="_blank" rel="noopener">Documentation</a> -->
+            </div>
+        </article>
+
+        <article class="project-card">
+            <div class="project-header">
+                <h2>Rainfall</h2>
+                <div class="project-tags">
+                    <code>Legacy / Reference</code>
+                </div>
+            </div>
+            <p>The original  implementation of Rainfall. Serves as the initial concept and current production deployment. It is such a mess lol.</p>
+            <div class="project-links">
+                <a href="https://git.catgirlboobs.gay/skt3623/rainfall" target="_blank" rel="noopener">Repository</a>
+            </div>
+        </article>
+
+        <article class="project-card">
+            <div class="project-header">
+                <h2>Self-Hosted Server Infrastructure</h2>
+                <div class="project-tags">
+                    <code>Linux</code>
+                    <code>Sharkey</code>
+                    <code>PostgreSQL</code>
+                    <code>Systemd</code>
+                </div>
+            </div>
+            <p>Self-managed bare-metal home server setup running Debian/Linux. Host for our Sharkey Fediverse instance, database, system telemetry, automated off-site backups, and web services.</p>
+            <div class="project-links">
+                <a href="https://sharkey.catgirlboobs.gay" target="_blank" rel="noopener">Fediverse Instance</a>
+                <a href="https://library.catgirlboobs.gay/" target="_blank" rel="noopener">Copyparty</a>
+                <a href="https://git.catgirlboobs.gay/" target="_blank" rel="noopener">Gitea</a>
+                <a href="https://mail.catgirlboobs.gay/" target="_blank" rel="noopener">Stalwart Email Server</a>
+                <a href="https://status.catgirlboobs.gay/status/sadie" target="_blank">Uptime Kuma Page</a>
+            </div>
+        </article>
+
+        <!-- 5. Future Project Template
+        <article class="project-card template-card">
+            <div class="project-header">
+                <h2>Future Project Title</h2>
+                <div class="project-tags">
+                    <code>Language/Tech</code>
+                    <code>Status</code>
+                </div>
+            </div>
+            <p>Brief overview of what the project does, key architecture details, and overall goals.</p>
+            <div class="project-links">
+                <a href="#" target="_blank" rel="noopener">Repository</a>
+                <a href="#" target="_blank" rel="noopener">Demo / Website</a>
+            </div>
+        </article> -->
+
+    </div>
+
+    <footer class="site-footer">
+        <nav class="footer-links" aria-label="Footer Navigation">
+            <a href="/privacynotice.html">Privacy Policy</a>
+            <span class="separator">•</span>
+            <a href="/termsofservice.html">Terms of Service</a>
+            <span class="separator">•</span>
+            <a href="/canary.html">Warrant Canary</a>
+        </nav>
+    </footer>
+</main>
 
 </body>
 </html>
