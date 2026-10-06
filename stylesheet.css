@@ -207,7 +207,7 @@ img{ margin:4px; }
     0 0 40px rgba(255,126,219,0.2);
 }
 
-.about-text{
+.about-text{Add a warrant canary
   flex:1.2;
   min-width:250px;
 }
@@ -218,4 +218,9 @@ img{ margin:4px; }
     flex-direction:column;
     text-align:center;
   }
+}
+
+pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
 }
