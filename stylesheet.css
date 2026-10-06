@@ -278,3 +278,38 @@ blockquote p:last-child {
     text-align: center;
   }
 }
+
+/* FOOTER STYLING */
+.site-footer {
+  margin-top: 2.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid rgba(255, 126, 219, 0.25);
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.footer-links a {
+  color: #7df9ff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s ease, text-shadow 0.2s ease;
+}
+
+.footer-links a:hover {
+  color: #ffffff;
+  text-shadow: 0 0 8px #7df9ff;
+}
+
+.footer-links .separator {
+  color: #ff7edb;
+  opacity: 0.6;
+  user-select: none;
+}
