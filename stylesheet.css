@@ -71,7 +71,7 @@ body {
           inset 0 0 120px rgba(0,0,0,0.4);
 }
 
-/* Scanlines */
+/* Scanline */
 .page::after {
   content: "";
   pointer-events: none;
@@ -201,7 +201,7 @@ blockquote p:last-child {
 .logo {
   font-weight: 700;
   font-size: 1.4rem;
-  letter-spacing: .5px;
+  letter-spacing: 0.5px;
   color: #ff7edb;
 }
 
@@ -229,9 +229,9 @@ blockquote p:last-child {
 
 /* Animations */
 @keyframes vaporwaveShift {
-  0% { background-position: 0% 50%; }
+  0% { background-position: 0 50%; }
   50% { background-position: 100% 50%; }
-  100% { background-position: 0% 50%; }
+  100% { background-position: 0 50%; }
 }
 
 @keyframes neonPulse {
